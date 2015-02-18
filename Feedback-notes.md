@@ -1,0 +1,7 @@
+- Clean up file structure
+- Unused files in the file structure
+- Testing 3rd party APIs is bad net citizenship. We should mock requests to APIs instead.
+- Readme says npm test, should be grunt execute
+- Get code running on a second computer (nitrous.io etc)
+- More aggressive JSHint settings
+- Extract methods
